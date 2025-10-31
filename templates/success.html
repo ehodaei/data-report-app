@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>گزارش آماده است</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background: #e8f5e9;
+            text-align: center;
+            direction: rtl;
+        }
+        .container {
+            background: white;
+            width: 400px;
+            margin: 100px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px #ccc;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+            background: #28a745;
+            padding: 10px 25px;
+            border-radius: 8px;
+        }
+        a:hover {
+            background: #218838;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>✅ گزارش آماده است!</h2>
+        <p>برای دانلود، روی دکمه زیر کلیک کنید:</p>
+        <a href="/download/{{ filename }}">دانلود گزارش PDF</a>
+    </div>
+</body>
+</html>
