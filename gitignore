@@ -1,0 +1,5 @@
+# فایل‌هایی که نباید به GitHub برن
+/static/reports/
+*.pdf
+*.png
+__pycache__/
